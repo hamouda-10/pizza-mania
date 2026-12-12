@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Antonio", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #0a0807;
+    color: #faf6f0;
+    font-family: var(--font-sans);
+    scroll-behavior: auto;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    background-color: #0a0807;
+    color: #faf6f0;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+}
+
+/* Cinematic subtle grain texture overlay */
+.film-grain {
+  background-image: radial-gradient(rgba(255, 248, 235, 0.04) 1px, transparent 0);
+  background-size: 3px 3px;
+}
+
+/* Angular wipe mask helper for synchronized pizza wheel transitions */
+.pizza-angular-mask {
+  -webkit-mask-image: conic-gradient(
+    from var(--wipe-start, -90deg),
+    #000 0deg,
+    #000 var(--wipe-deg, 0deg),
+    transparent calc(var(--wipe-deg, 0deg) + 18deg),
+    transparent 360deg
+  );
+  mask-image: conic-gradient(
+    from var(--wipe-start, -90deg),
+    #000 0deg,
+    #000 var(--wipe-deg, 0deg),
+    transparent calc(var(--wipe-deg, 0deg) + 18deg),
+    transparent 360deg
+  );
+}
+
+.pizza-angular-mask-ccw {
+  -webkit-mask-image: conic-gradient(
+    from var(--wipe-start, -90deg),
+    transparent 0deg,
+    transparent calc(360deg - var(--wipe-deg, 0deg) - 18deg),
+    #000 calc(360deg - var(--wipe-deg, 0deg)),
+    #000 360deg
+  );
+  mask-image: conic-gradient(
+    from var(--wipe-start, -90deg),
+    transparent 0deg,
+    transparent calc(360deg - var(--wipe-deg, 0deg) - 18deg),
+    #000 calc(360deg - var(--wipe-deg, 0deg)),
+    #000 360deg
+  );
+}
+
+/* Optical crispness & drop shadow for normalized transparent pizzas */
+.pizza-studio-shadow {
+  filter: drop-shadow(0 28px 46px rgba(0, 0, 0, 0.72)) drop-shadow(0 8px 18px rgba(0, 0, 0, 0.55));
+}
+
+.pizza-soft-shadow {
+  filter: drop-shadow(0 18px 28px rgba(0, 0, 0, 0.6));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

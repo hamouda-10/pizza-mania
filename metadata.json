@@ -1,0 +1,8 @@
+{
+  "name": "PIZZA MANIA",
+  "description": "Different Slices. Different Worlds. Interactive artisanal wood-fired pizza showcase with six flavor worlds, cinematic wheel transitions, scroll storytelling, and custom pie builder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
